@@ -177,7 +177,6 @@
                         <a href="assets/docs/Muhammad_Bilal_CV.pdf" download="Muhammad_Bilal_CV.pdf" aria-label="Download CV (PDF)" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 border border-slate-300 dark:border-slate-700 text-base font-semibold rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 hover:scale-105 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">
                             <i data-lucide="download" class="w-4 h-4" aria-hidden="true"></i> Download CV
                         </a>
-                        <a href="#contact" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 border border-slate-300 dark:border-slate-700 text-base font-semibold rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-900 hover:scale-105 hover:border-brand-500 hover:text-brand-600 dark:hover:text-brand-400 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950">Hire Me</a>
                     </div>
 
                     <!-- Socials / Quick contact -->
@@ -451,44 +450,48 @@
         </div>
     </section>
 
-    <!-- Projects Section -->
+        <!-- Projects Section -->
     <section id="projects" class="py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto space-y-4 mb-12">
                 <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white sm:text-4xl">Selected Projects</h2>
                 <p class="text-lg text-slate-500 dark:text-slate-400">
-                    Machine learning, NLP and agentic AI work, personal and for clients.
+                    Web scraping, dashboards, machine learning and NLP work, for clients and personal.
                 </p>
             </div>
 
             <div class="flex flex-wrap items-center justify-center gap-2 mb-10" role="group" aria-label="Filter projects">
                 <button class="project-filter-btn px-4 py-1.5 text-xs font-semibold rounded-full bg-brand-600 text-white shadow-sm hover:scale-105 transition-all duration-300" data-filter="all">All Projects</button>
+                <button class="project-filter-btn px-4 py-1.5 text-xs font-semibold rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 hover:scale-105 transition-all duration-300" data-filter="scraping">Web Scraping &amp; Dashboards</button>
                 <button class="project-filter-btn px-4 py-1.5 text-xs font-semibold rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 hover:scale-105 transition-all duration-300" data-filter="ml">Machine Learning</button>
                 <button class="project-filter-btn px-4 py-1.5 text-xs font-semibold rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 hover:scale-105 transition-all duration-300" data-filter="nlp">NLP</button>
-                <button class="project-filter-btn px-4 py-1.5 text-xs font-semibold rounded-full bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-800 hover:border-brand-500 hover:scale-105 transition-all duration-300" data-filter="agents">RAG &amp; Agents</button>
             </div>
 
             <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- EDIT: replace every [bracketed] item with your real project details -->
-                <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="ml">
-                    <div class="h-40 bg-gradient-to-tr from-brand-600/20 to-indigo-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
-                        <span class="text-[10px] font-bold font-mono text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-900/40 px-2 py-1 rounded-md self-start">PERSONAL PROJECT</span>
-                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">[ML project name]</h3>
+
+                <!-- 1. E-commerce Price Monitor (client, delivered) -->
+                <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="scraping">
+                    <div class="h-40 bg-gradient-to-tr from-indigo-600/20 to-purple-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
+                        <span class="text-[10px] font-bold font-mono text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-950/60 px-2 py-1 rounded-md self-start">CLIENT PROJECT</span>
+                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">E-commerce Price Monitoring Scraper &amp; Dashboard</h3>
                     </div>
                     <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
                         <p class="text-sm text-slate-500 dark:text-slate-400">
-                            [One or two sentences: the problem, your approach, and the result.]
+                            Tracks competitor prices automatically. It scrapes product title, price and availability from static and dynamic sites, with fallbacks for hard-to-parse pages. Price history is stored in SQL, Slack or email alerts fire when prices change, and a Streamlit dashboard shows comparisons and trends.
                         </p>
                         <div>
                             <div class="flex flex-wrap gap-1.5 mb-4">
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 1]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 2]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 3]</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Python</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Playwright</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">BeautifulSoup</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Streamlit</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Plotly</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">SQL</span>
                             </div>
                             <div class="flex items-center justify-between text-xs pt-4 border-t border-slate-100 dark:border-slate-800">
-                                <span class="font-bold text-slate-400 dark:text-slate-500">[Key result]</span>
-                                <a href="https://github.com/codewithbilalshaheen-arc" target="_blank" rel="noopener noreferrer"
-                                    class="font-bold text-brand-500 hover:text-brand-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
+                                <span class="font-bold text-slate-400 dark:text-slate-500">Delivered</span>
+                                <a href="https://github.com/codewithbilalshaheen-arc/ecommerce-price-monitor" target="_blank" rel="noopener noreferrer"
+                                    class="font-bold text-purple-500 hover:text-purple-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
                                     GitHub <i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i>
                                 </a>
                             </div>
@@ -496,25 +499,25 @@
                     </div>
                 </div>
 
-                <!-- EDIT: replace every [bracketed] item with your real project details -->
+                <!-- 2. Text Classification Pipeline (client, completed) -->
                 <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="nlp">
                     <div class="h-40 bg-gradient-to-tr from-emerald-600/20 to-teal-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
-                        <span class="text-[10px] font-bold font-mono text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-1 rounded-md self-start">PERSONAL PROJECT</span>
-                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">[NLP project name]</h3>
+                        <span class="text-[10px] font-bold font-mono text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2 py-1 rounded-md self-start">CLIENT PROJECT</span>
+                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">Text Classification Pipeline</h3>
                     </div>
                     <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
                         <p class="text-sm text-slate-500 dark:text-slate-400">
-                            [One or two sentences: the problem, your approach, and the result.]
+                            A reproducible pipeline that turns a raw, messy text CSV into a clean, feature-ready dataset and a trained, evaluated classification model. It follows the same structure I use for client data-cleaning and NLP work.
                         </p>
                         <div>
                             <div class="flex flex-wrap gap-1.5 mb-4">
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 1]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 2]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 3]</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Python</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Jupyter</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Google Colab</span>
                             </div>
                             <div class="flex items-center justify-between text-xs pt-4 border-t border-slate-100 dark:border-slate-800">
-                                <span class="font-bold text-slate-400 dark:text-slate-500">[Key result]</span>
-                                <a href="https://github.com/codewithbilalshaheen-arc" target="_blank" rel="noopener noreferrer"
+                                <span class="font-bold text-slate-400 dark:text-slate-500">Completed</span>
+                                <a href="https://github.com/codewithbilalshaheen-arc/text-classification-pipeline" target="_blank" rel="noopener noreferrer"
                                     class="font-bold text-emerald-500 hover:text-emerald-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
                                     GitHub <i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i>
                                 </a>
@@ -523,26 +526,56 @@
                     </div>
                 </div>
 
-                <!-- EDIT: replace every [bracketed] item with your real project details -->
-                <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="agents">
-                    <div class="h-40 bg-gradient-to-tr from-indigo-600/20 to-purple-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
-                        <span class="text-[10px] font-bold font-mono text-purple-600 dark:text-purple-400 bg-purple-50 dark:bg-purple-950/60 px-2 py-1 rounded-md self-start">CLIENT PROJECT</span>
-                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">[RAG or agent project name]</h3>
+                <!-- 3. LinkedIn Job Market Prediction (personal research, in progress) -->
+                <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="ml">
+                    <div class="h-40 bg-gradient-to-tr from-brand-600/20 to-indigo-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
+                        <span class="text-[10px] font-bold font-mono text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-900/40 px-2 py-1 rounded-md self-start">RESEARCH PROJECT</span>
+                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">LinkedIn Job Market Prediction</h3>
                     </div>
                     <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
                         <p class="text-sm text-slate-500 dark:text-slate-400">
-                            [One or two sentences: the problem, your approach, and the result.]
+                            Research on predicting LinkedIn job market trends with machine learning, NLP and deep learning. This is the work behind a research paper I plan to publish.
                         </p>
                         <div>
                             <div class="flex flex-wrap gap-1.5 mb-4">
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 1]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 2]</span>
-                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">[Tool 3]</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Python</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Deep Learning</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">NLP</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Jupyter</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Google Colab</span>
                             </div>
                             <div class="flex items-center justify-between text-xs pt-4 border-t border-slate-100 dark:border-slate-800">
-                                <span class="font-bold text-slate-400 dark:text-slate-500">[Key result]</span>
-                                <a href="https://github.com/codewithbilalshaheen-arc" target="_blank" rel="noopener noreferrer"
-                                    class="font-bold text-purple-500 hover:text-purple-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
+                                <span class="font-bold text-slate-400 dark:text-slate-500">In progress</span>
+                                <a href="https://github.com/codewithbilalshaheen-arc/LinkedIn_Job_Market_Prediction" target="_blank" rel="noopener noreferrer"
+                                    class="font-bold text-brand-500 hover:text-brand-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
+                                    GitHub <i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. CVD Health Prediction (personal, completed) -->
+                <div class="project-card bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-md hover:shadow-xl hover:-translate-y-1.5 hover:scale-[1.02] hover:border-brand-500 dark:hover:border-brand-500 transition-all duration-300 overflow-hidden flex flex-col h-full" data-category="ml">
+                    <div class="h-40 bg-gradient-to-tr from-brand-600/20 to-indigo-600/10 p-6 flex flex-col justify-between border-b border-slate-200 dark:border-slate-800/80 relative overflow-hidden">
+                        <span class="text-[10px] font-bold font-mono text-brand-600 dark:text-brand-400 bg-brand-50 dark:bg-brand-900/40 px-2 py-1 rounded-md self-start">PERSONAL PROJECT</span>
+                        <h3 class="text-xl font-extrabold text-slate-800 dark:text-white relative z-10">CVD Health Prediction</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+                        <p class="text-sm text-slate-500 dark:text-slate-400">
+                            A Logistic Regression model that predicts heart disease on a heavily imbalanced dataset (about 92% No, 8% Yes). A stratified 80/20 split, standardized features and balanced class weights keep it from simply predicting "No" every time.
+                        </p>
+                        <div>
+                            <div class="flex flex-wrap gap-1.5 mb-4">
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Python</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Logistic Regression</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Jupyter</span>
+                                <span class="text-[10px] font-mono bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-md text-slate-600 dark:text-slate-300">Google Colab</span>
+                            </div>
+                            <div class="flex items-center justify-between text-xs pt-4 border-t border-slate-100 dark:border-slate-800">
+                                <span class="font-bold text-slate-400 dark:text-slate-500">Completed</span>
+                                <a href="https://github.com/codewithbilalshaheen-arc/CVD-Health-Prediction" target="_blank" rel="noopener noreferrer"
+                                    class="font-bold text-brand-500 hover:text-brand-600 hover:scale-105 transition-all duration-300 inline-flex items-center gap-1 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950 rounded">
                                     GitHub <i data-lucide="external-link" class="w-3 h-3" aria-hidden="true"></i>
                                 </a>
                             </div>
@@ -554,7 +587,7 @@
         </div>
     </section>
 
-    <!-- Freelance & Education -->
+        <!-- Freelance & Education -->
     <section id="experience"
         class="py-20 bg-slate-100/50 dark:bg-slate-900/30 border-t border-slate-200 dark:border-slate-800/50">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -564,30 +597,29 @@
             </div>
 
             <div class="relative border-l border-slate-200 dark:border-slate-800 ml-4 md:ml-32 space-y-12">
-                <!-- EDIT: replace the bracketed freelance details with your real ones -->
                 <div class="relative pl-8 group hover:-translate-x-1 transition-all duration-300">
                     <span class="hidden md:block absolute right-full mr-8 top-1.5 text-right text-xs font-bold text-slate-400 dark:text-slate-500 font-mono w-24">
-                        [YEAR] - PRESENT
+                        2026 - PRESENT
                     </span>
                     <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full border-2 border-brand-500 bg-white dark:bg-slate-900 group-hover:scale-125 transition-all duration-300"></div>
                     <div class="space-y-2">
-                        <span class="inline-block md:hidden text-xs font-bold text-brand-500 font-mono mb-1">[YEAR] - PRESENT</span>
+                        <span class="inline-block md:hidden text-xs font-bold text-brand-500 font-mono mb-1">2026 - PRESENT</span>
                         <h3 class="text-xl font-bold text-slate-800 dark:text-white">Freelance Data Scientist</h3>
-                        <p class="text-sm font-semibold text-slate-500 dark:text-brand-400">[Platform or direct clients] | Remote</p>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">[What you deliver: for example ML models, NLP pipelines, RAG chatbots, in Python. Add one real result.]</p>
+                        <p class="text-sm font-semibold text-slate-500 dark:text-brand-400">Upwork &amp; Freelancer | Remote</p>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Delivered 4 client projects in web scraping, dashboards, machine learning and NLP/RAG, built in Python.</p>
                     </div>
                 </div>
 
                 <div class="relative pl-8 group hover:-translate-x-1 transition-all duration-300">
                     <span class="hidden md:block absolute right-full mr-8 top-1.5 text-right text-xs font-bold text-slate-400 dark:text-slate-500 font-mono w-24">
-                        [START] - [END]
+                        2025 - PRESENT
                     </span>
                     <div class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full border-2 border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 group-hover:scale-125 transition-all duration-300"></div>
                     <div class="space-y-2">
-                        <span class="inline-block md:hidden text-xs font-bold text-brand-500 font-mono mb-1">[START] - [END]</span>
+                        <span class="inline-block md:hidden text-xs font-bold text-brand-500 font-mono mb-1">2025 - PRESENT</span>
                         <h3 class="text-xl font-bold text-slate-800 dark:text-white">BS Data Science</h3>
                         <p class="text-sm font-semibold text-slate-500 dark:text-brand-400">Air University | Islamabad, Pakistan</p>
-                        <p class="text-sm text-slate-500 dark:text-slate-400">[Relevant coursework: for example machine learning, statistics, databases, NLP.]</p>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Studying data science since September 2025. Python certified through the Pakistan Skill Development Initiative (PSDI).</p>
                     </div>
                 </div>
 
