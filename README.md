@@ -1,68 +1,66 @@
 # Muhammad Bilal | Portfolio
 
-Personal portfolio website for a freelance data scientist specializing in **NLP & RAG Systems**, **Agentic AI Development**, **Web Scraping**, and **Dashboard Development**. The site is built to show prospective clients what I can do for them: intelligent AI solutions, reliable data collection, automated workflows, and clear, decision-ready dashboards.
+Personal portfolio website of a freelance data scientist specializing in **Machine Learning**, **NLP & RAG Systems**, and **Agentic AI**. The site shows prospective clients and recruiters what I can build: intelligent AI solutions, reliable data pipelines, and clear, decision-ready dashboards.
 
-🔗 **Live site:** [add your deployed URL here]
+🔗 **Live site:** [codewithbilalshaheen-arc.github.io](https://codewithbilalshaheen-arc.github.io/Portfolio)
 
 ---
 
 ## About
 
-I'm a freelance data scientist based in Islamabad, Pakistan. I build Python-based solutions that turn messy data and repetitive manual work into dependable, intelligent systems: from retrieval-augmented generation (RAG) pipelines and AI agents, to scraping workflows and interactive dashboards.
+I'm a Data Science student (BS Data Science, Air University) and freelancer based in Islamabad, Pakistan. I build Python-based solutions that turn messy data and repetitive manual work into dependable, intelligent systems, from machine learning models and RAG pipelines to AI agents and interactive dashboards.
 
-This portfolio presents my services, selected projects (including work in progress, labelled honestly as such), and a way to get in touch.
+This portfolio presents my skills, services, selected projects, experience, and a simple way to get in touch.
 
-## Services
+## Sections
 
-- **NLP & RAG Builder:** document Q&A, knowledge-base chatbots, and retrieval pipelines grounded in your own data
-- **Agentic AI Developer:** AI agents that use tools, make decisions, and automate multi-step tasks
-- **Web Scraping:** reliable, structured data collection from websites, delivered as CSV, JSON, or databases
-- **Dashboard Developer:** interactive dashboards that turn raw data into clear business insights
+- **Hero:** introduction with a typewriter-style headline
+- **About:** background and focus areas
+- **Skills:** tools and technologies I work with
+- **Services:** what I can build for clients
+- **Projects:** filterable project cards (All, Machine Learning, NLP, and more)
+- **Experience:** work and learning journey
+- **Contact:** contact form that opens a pre-filled email, plus direct links
 
 ## Features
 
 - **Light/dark theme toggle** with the preference saved in `localStorage`
-- **Brass cursor glow** that follows the pointer with lerp easing
-- **Scroll-reveal animations** powered by `IntersectionObserver`
-- **Ledger-inspired design motif** used across sections
+- **Typewriter effect** in the hero section
+- **Custom cursor effect** on desktop
+- **Project filters** to browse work by category
+- **Downloadable CV** (`assets/docs/Muhammad_Bilal_CV.pdf`)
+- **Contact form** that composes a `mailto:` email, so it works on static hosting without a backend
 - **Responsive layout** for desktop, tablet, and mobile
-- **No frameworks or build step**: just HTML, CSS, and vanilla JavaScript
+- **No build step:** just HTML, CSS, and vanilla JavaScript
 
 ## Tech Stack
 
 | Layer | Details |
 | --- | --- |
 | Markup | HTML5 |
-| Styling | CSS3 (custom properties, Grid, Flexbox) |
-| Behavior | Vanilla JavaScript (ES6+) |
-| Fonts | Fraunces, Inter, JetBrains Mono |
-
-## Design System: "Study at Dusk"
-
-| Role | Color |
-| --- | --- |
-| Background (dark) | `#10141C` |
-| Paper / text | `#F5F0E6` |
-| Accent (brass) | `#C9A961` |
-| Secondary (dusk blue) | `#3B5A7A` |
-
-Typography pairs **Fraunces** for headings, **Inter** for body text, and **JetBrains Mono** for code and ledger-style details.
+| Styling | Tailwind CSS (CDN) plus custom CSS in `assets/css/styles.css` |
+| Behavior | Vanilla JavaScript (ES6+) in `assets/js/script.js` |
+| Fonts | Inter, Fira Code (Google Fonts) |
+| Hosting | GitHub Pages |
 
 ## Project Structure
 
 ```
 Portfolio/
 ├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
 ├── assets/
-│   └── images/
+│   ├── css/
+│   │   └── styles.css
+│   ├── js/
+│   │   └── script.js
+│   ├── images/
+│   │   ├── Profile_Photo.png
+│   │   └── about.png
+│   └── docs/
+│       └── Muhammad_Bilal_CV.pdf
+├── LICENSE
 └── README.md
 ```
-
-> Adjust this tree to match the actual repo layout.
 
 ## Getting Started
 
@@ -83,24 +81,28 @@ Then visit `http://localhost:8000`.
 
 ## Deployment
 
-The site is fully static and can be hosted on GitHub Pages, Netlify, or Vercel.
+The site is fully static and deployed with **GitHub Pages** from the `main` branch (root folder). Every push to `main` automatically updates the live site within a couple of minutes.
 
-**GitHub Pages:** go to *Settings → Pages*, choose the `main` branch and the root folder, then save.
+To deploy your own copy: go to *Settings → Pages*, choose the `main` branch and the `/ (root)` folder, then save.
+
+It can also be hosted on Netlify, Cloudflare Pages, or Vercel with no build command.
 
 ## Customization
 
-- **Colors:** edit the CSS custom properties at the top of the stylesheet.
 - **Content:** update the text and project entries directly in `index.html`.
-- **Photo:** replace the image in `assets/images/` and keep the same filename (or update the `src`).
+- **Styles:** edit `assets/css/styles.css` or the Tailwind classes in `index.html`.
+- **Photos:** replace the images in `assets/images/` and keep the same filenames (or update the `src`).
+- **CV:** replace `assets/docs/Muhammad_Bilal_CV.pdf` with your latest version.
+- **Contact email:** change the `CONTACT_EMAIL` constant in `assets/js/script.js`.
 
 ## Contact
 
-- **Email:** [your email]
-- **LinkedIn:** [your LinkedIn URL]
-- **Upwork / Fiverr:** [your profile URL]
+- **Email:** [codewithbilalshaheen@gmail.com](mailto:codewithbilalshaheen@gmail.com)
+- **LinkedIn:** [linkedin.com/in/muhammad-bilal-002618367](https://www.linkedin.com/in/muhammad-bilal-002618367)
 - **GitHub:** [@codewithbilalshaheen-arc](https://github.com/codewithbilalshaheen-arc)
+- **Freelance:** Upwork / Freelancer.com / PeoplePerHour (links in the portfolio)
 
 ## License
 
 © 2026 Muhammad Bilal. All rights reserved.
-Source is shared for viewing purposes; please do not copy the design or content without permission.
+Source is shared for viewing purposes; please do not copy the design or content without permission. See [LICENSE](LICENSE) for details.
