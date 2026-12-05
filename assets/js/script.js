@@ -662,7 +662,7 @@ filterButtons.forEach(btn => {
 // --- Contact Form (sends the message straight to my inbox via Web3Forms) ---
 // Web3Forms: free access key from https://web3forms.com (enter your email there and the key is sent to you).
 // The key is safe to keep in public code and keeps your email address out of the page.
-const WEB3FORMS_ACCESS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE';
+const WEB3FORMS_ACCESS_KEY = '7e80e786-f5b7-404a-8f7b-75b01a975914';
 const contactForm = document.getElementById('contact-form');
 const formFeedback = document.getElementById('form-feedback');
 const btnSendMessage = document.getElementById('btn-send-message');
