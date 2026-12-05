@@ -789,3 +789,4 @@ document.getElementById('current-year').textContent = new Date().getFullYear();
         cursor.classList.remove('is-visible');
     });
 })();
+
