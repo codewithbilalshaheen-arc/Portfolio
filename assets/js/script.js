@@ -659,10 +659,10 @@ filterButtons.forEach(btn => {
 });
 
 
-// --- Contact Form (sends the message straight to my inbox via FormSubmit) ---
-// Form endpoint. After you activate the form, replace the email in this URL with the private
-// random alias FormSubmit gives you, so your address is not visible in the page code.
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/codewithbilalshaheen@gmail.com';
+// --- Contact Form (sends the message straight to my inbox via Web3Forms) ---
+// Web3Forms: free access key from https://web3forms.com (enter your email there and the key is sent to you).
+// The key is safe to keep in public code and keeps your email address out of the page.
+const WEB3FORMS_ACCESS_KEY = 'PASTE_YOUR_WEB3FORMS_ACCESS_KEY_HERE';
 const contactForm = document.getElementById('contact-form');
 const formFeedback = document.getElementById('form-feedback');
 const btnSendMessage = document.getElementById('btn-send-message');
@@ -699,29 +699,30 @@ btnSendMessage.addEventListener('click', async (e) => {
     btnSendMessage.textContent = 'Sending...';
 
     try {
-        const response = await fetch(FORM_ENDPOINT, {
+        const response = await fetch('https://api.web3forms.com/submit', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({
+                access_key: WEB3FORMS_ACCESS_KEY,
+                subject: `Portfolio message: ${subject}`,
+                from_name: name,
                 name: name,
                 email: email,
                 problem: subject,
-                message: message,
-                _subject: `Portfolio message: ${subject}`,
-                _template: 'table',
-                _captcha: 'false',
-                _honey: ''
+                message: message
             })
         });
         const result = await response.json();
 
-        if (response.ok && (result.success === true || result.success === 'true')) {
+        if (response.ok && result.success) {
             contactForm.reset();
             showFeedback(false, 'Thank you! Your message was sent. I will reply to you by email soon.');
         } else {
+            console.error('Contact form: Web3Forms replied', response.status, result);
             throw new Error(result.message || 'Send failed');
         }
     } catch (err) {
+        console.error('Contact form error:', err);
         showFeedback(true, 'Sorry, the message could not be sent. Please try again in a moment or contact me on LinkedIn.');
     } finally {
         btnSendMessage.disabled = false;
@@ -789,4 +790,3 @@ document.getElementById('current-year').textContent = new Date().getFullYear();
         cursor.classList.remove('is-visible');
     });
 })();
-
