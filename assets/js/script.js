@@ -660,7 +660,9 @@ filterButtons.forEach(btn => {
 
 
 // --- Contact Form (sends the message straight to my inbox via FormSubmit) ---
-const CONTACT_EMAIL = 'codewithbilalshaheen@gmail.com';
+// Form endpoint. After you activate the form, replace the email in this URL with the private
+// random alias FormSubmit gives you, so your address is not visible in the page code.
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/codewithbilalshaheen@gmail.com';
 const contactForm = document.getElementById('contact-form');
 const formFeedback = document.getElementById('form-feedback');
 const btnSendMessage = document.getElementById('btn-send-message');
@@ -697,7 +699,7 @@ btnSendMessage.addEventListener('click', async (e) => {
     btnSendMessage.textContent = 'Sending...';
 
     try {
-        const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+        const response = await fetch(FORM_ENDPOINT, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify({
@@ -720,7 +722,7 @@ btnSendMessage.addEventListener('click', async (e) => {
             throw new Error(result.message || 'Send failed');
         }
     } catch (err) {
-        showFeedback(true, `Sorry, the message could not be sent. Please try again or write to me at ${CONTACT_EMAIL}.`);
+        showFeedback(true, 'Sorry, the message could not be sent. Please try again in a moment or contact me on LinkedIn.');
     } finally {
         btnSendMessage.disabled = false;
         btnSendMessage.classList.remove('opacity-70', 'cursor-not-allowed');
