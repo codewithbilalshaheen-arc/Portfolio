@@ -64,7 +64,7 @@ mobileMenu.querySelectorAll('a').forEach(link => {
 
 // --- Hero Typing Effect ---
 const typewriter = document.getElementById('typewriter');
-const phrases = ['Data Scientist', 'NLP & RAG Builder', 'Agentic AI Developer'];
+const phrases = ['Data Scientist', 'NLP Builder', 'Power BI & Tableau Developer'];
 
 if (typewriter) {
     if (prefersReducedMotion) {
@@ -659,7 +659,7 @@ filterButtons.forEach(btn => {
 });
 
 
-// --- Contact Form (opens the visitor's email app with the message pre-filled) ---
+// --- Contact Form (sends the message straight to my inbox via FormSubmit) ---
 const CONTACT_EMAIL = 'codewithbilalshaheen@gmail.com';
 const contactForm = document.getElementById('contact-form');
 const formFeedback = document.getElementById('form-feedback');
@@ -676,7 +676,7 @@ function showFeedback(isError, message) {
     formFeedback.textContent = message;
 }
 
-btnSendMessage.addEventListener('click', (e) => {
+btnSendMessage.addEventListener('click', async (e) => {
     e.preventDefault();
 
     // Native validation (required fields, valid email) with browser messages
@@ -690,10 +690,43 @@ btnSendMessage.addEventListener('click', (e) => {
     const subject = document.getElementById('subject').value.trim();
     const message = document.getElementById('message').value.trim();
 
-    const body = `${message}\n\n--\n${name}\n${email}`;
-    window.location.href = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    // Sending state
+    const originalButtonHTML = btnSendMessage.innerHTML;
+    btnSendMessage.disabled = true;
+    btnSendMessage.classList.add('opacity-70', 'cursor-not-allowed');
+    btnSendMessage.textContent = 'Sending...';
 
-    showFeedback(false, `Opening your email app. If nothing opens, write to me at ${CONTACT_EMAIL}.`);
+    try {
+        const response = await fetch(`https://formsubmit.co/ajax/${CONTACT_EMAIL}`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify({
+                name: name,
+                email: email,
+                problem: subject,
+                message: message,
+                _subject: `Portfolio message: ${subject}`,
+                _template: 'table',
+                _captcha: 'false',
+                _honey: ''
+            })
+        });
+        const result = await response.json();
+
+        if (response.ok && (result.success === true || result.success === 'true')) {
+            contactForm.reset();
+            showFeedback(false, 'Thank you! Your message was sent. I will reply to you by email soon.');
+        } else {
+            throw new Error(result.message || 'Send failed');
+        }
+    } catch (err) {
+        showFeedback(true, `Sorry, the message could not be sent. Please try again or write to me at ${CONTACT_EMAIL}.`);
+    } finally {
+        btnSendMessage.disabled = false;
+        btnSendMessage.classList.remove('opacity-70', 'cursor-not-allowed');
+        btnSendMessage.innerHTML = originalButtonHTML;
+        if (window.lucide) lucide.createIcons();
+    }
 });
 
 
